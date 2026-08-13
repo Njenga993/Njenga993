@@ -6,9 +6,9 @@
 
 Building web platforms end-to-end — from data model to deployed product.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square)](https://github.com/Njenga993)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/kelvin-kamau)
-[![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:njengak993@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square)](https://njenga993.github.io/kspace/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-kamau-788160277/)
+[![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:kamaukelvin077@gmail.com)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kamau_nje)
 
 </div>
@@ -25,7 +25,7 @@ Most of what I build lives on the **Laravel / PostgreSQL / Next.js** stack, with
 
 - Currently building **UwanjaOS** — an FKF-aligned football league management platform (Laravel/PostgreSQL API + Next.js frontend)
 - Also shipping a full UI/UX redesign for **FinanceFlow**, a Laravel personal finance dashboard
-- Reach me at **njengak993@gmail.com**
+- Reach me at **kamaukelvin077@gmail.com**
 
 ---
 
@@ -95,8 +95,9 @@ Most of what I build lives on the **Laravel / PostgreSQL / Next.js** stack, with
 
 <div align="center">
 
-![Kamau's GitHub stats](https://github-readme-stats.vercel.app/api?username=Njenga993&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Njenga993&theme=default&hide_border=true&layout=compact)
+![Kamau's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Njenga993&show_icons=true&theme=default&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Njenga993&theme=default&hide_border=true&layout=compact)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Njenga993&theme=default&hide_border=true)
 
@@ -107,6 +108,6 @@ Most of what I build lives on the **Laravel / PostgreSQL / Next.js** stack, with
 <div align="center">
 
 **Currently open to freelance full-stack and digital management work.**
-Reach out at njengak993@gmail.com
+Reach out at kamaukelvin077@gmail.com
 
 </div>
