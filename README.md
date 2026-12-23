@@ -5,7 +5,7 @@
 
 I build web platforms end to end, from the data model to the deployed product: league software, point-of-sale systems, online shops and content sites for organisations in East Africa.
 
-I'm the developer and digital manager at **Nyakazi Organics**, and I take on freelance work under my own brand, **Kspace**.
+I'm the developer and digital manager and I take on freelance work under my own brand, **Kspace**.
 
 **[Portfolio](https://njenga993.github.io/kspace/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kelvin-kamau-788160277/)** &nbsp;·&nbsp; **[Email](mailto:kamaukelvin077@gmail.com)** &nbsp;·&nbsp; **[X](https://x.com/kamau_nje)**
 
