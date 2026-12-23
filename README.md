@@ -1,113 +1,50 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Kelvin Kamau, full-stack developer in Nairobi and Gilgil, Kenya" width="100%">
+</picture>
 
-# Kamau Kelvin Njenga
+I build web platforms end to end, from the data model to the deployed product: league software, point-of-sale systems, online shops and content sites for organisations in East Africa.
 
-### Full-Stack Developer · Digital Manager · Kspace
+I'm the developer and digital manager at **Nyakazi Organics**, and I take on freelance work under my own brand, **Kspace**.
 
-Building web platforms end-to-end — from data model to deployed product.
+**[Portfolio](https://njenga993.github.io/kspace/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kelvin-kamau-788160277/)** &nbsp;·&nbsp; **[Email](mailto:kamaukelvin077@gmail.com)** &nbsp;·&nbsp; **[X](https://x.com/kamau_nje)**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square)](https://njenga993.github.io/kspace/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-kamau-788160277/)
-[![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:kamaukelvin077@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kamau_nje)
+## Now building: UwanjaOS
 
-</div>
+**The digital pitch for Kenyan football.** A league management platform for grassroots and semi-pro football, modelled on the real FKF structure from national level down to sub-county.
 
----
+- **Run a competition:** leagues, cups and group-plus-knockout formats, with generated fixtures and automatic standings
+- **Register people:** clubs, squads and player cards, with M-Pesa for entry fees
+- **Cover the match:** referee and commissioner assignments, match events and public match reports
+- **Serve many organisers:** one platform with separate organisations and role-based access
 
-## About
+`Django` `React` `PostgreSQL`
 
-I'm a full-stack developer and digital manager based in Gilgil / Nairobi, Kenya, operating under the **Kspace** brand. I hold a BSc in Information Science (ICT) from Meru University of Science and Technology (2020–2024).
+## Selected work
 
-I currently work as developer and digital manager at **Nyakazi Organics**, alongside a run of freelance client builds spanning e-commerce, SaaS dashboards, conference platforms, and content-driven marketing sites.
+| Project | What I built | Stack |
+|:--|:--|:--|
+| **SellSync POS** | Multi-tenant point of sale with 16+ modules, including inventory, purchasing, profit and loss, and Z-reports | Laravel, PostgreSQL, Railway |
+| **Seed Savers Network Kenya** | Flagship site rebuild and CMS migration, with an accessible, keyboard-friendly navigation | React, WordPress, Strapi, Next.js |
+| **Agrodakk Foods** | Online storefront on a headless CMS, with category filtering | Next.js, Strapi, Tailwind |
+| **Elixir Biotech** | Marketing site overhaul: animation, a consistent palette, and SEO with structured data | React, TypeScript |
+| **FinanceFlow** | Personal finance dashboard covering budgets, savings, debts and investments; full redesign in progress | Laravel, Chart.js |
 
-Most of what I build lives on the **Laravel / PostgreSQL / Next.js** stack, with a habit of leaning on headless CMS architecture (Strapi) when a client needs to manage their own content long-term.
+## Toolkit
 
-- Currently building **UwanjaOS** — an FKF-aligned football league management platform (Laravel/PostgreSQL API + Next.js frontend)
-- Also shipping a full UI/UX redesign for **FinanceFlow**, a Laravel personal finance dashboard
-- Reach me at **kamaukelvin077@gmail.com**
+| Area | Tools |
+|:--|:--|
+| **Reach for first** | Laravel, Django, React, Next.js, PostgreSQL, Tailwind CSS |
+| **Languages** | TypeScript, JavaScript, Python, PHP |
+| **Content and CMS** | Strapi, WordPress |
+| **Also work with** | Vue.js, Vite, Flask, MySQL, MongoDB |
+| **Ship with** | Git, GitHub Actions, Nginx, Railway, Vercel, AWS |
+| **Design in** | Figma, Framer, Photoshop, Illustrator |
 
----
+When a client needs to run their own content long term, I usually build on a headless CMS, so they can update the site without calling a developer.
 
-## Stack
+## Work with me
 
-**Languages & Frameworks**
+I'm open to freelance full-stack and digital management work. Tell me what you're trying to build and where it's stuck: **[kamaukelvin077@gmail.com](mailto:kamaukelvin077@gmail.com)**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Backend & Data**
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=flat-square&logo=strapi&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-117AC9?style=flat-square&logo=wordpress&logoColor=white)
-
-**Infra & Tools**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=flat-square&logo=windowsterminal&logoColor=white)
-
-**Design**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-000000?style=flat-square&logo=framer&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
-
----
-
-## Selected Work
-
-| Project | Stack | Notes |
-|---|---|---|
-| UwanjaOS | Laravel, PostgreSQL, Next.js | FKF-aligned football league management SaaS — Phase 1 in active development |
-| FinanceFlow | Laravel | Personal finance dashboard, full UI/UX redesign in progress |
-| SellSync POS | Laravel, PostgreSQL, Railway | Multi-tenant point-of-sale SaaS |
-| AgroDakk Foods | Next.js, Strapi, Tailwind | Headless-CMS e-commerce storefront |
-| Elixir Biotech | React, TypeScript | Marketing site — animation, palette, and SEO overhaul |
-| Seed Savers Network Kenya | React → WordPress, Strapi, Next.js | Flagship rebuild and CMS migration |
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Kamau's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Njenga993&show_icons=true&theme=default&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Njenga993&theme=default&hide_border=true&layout=compact)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Njenga993&theme=default&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-**Currently open to freelance full-stack and digital management work.**
-Reach out at kamaukelvin077@gmail.com
-
-</div>
+<sub>BSc Information Science (ICT), Meru University of Science and Technology, 2020–2024</sub>
